@@ -53,7 +53,7 @@ Small, thin and rare classes remain the bottleneck.
 
 `SelectiveScan1D` implements a selective state-space scan (`d_state=16`, `d_conv=3`,
 `expand=2`) with input-dependent Δ, B and C projections. `VMambaBlock` wraps it into a
-four-directional 2D scan — left→right, right→left, top→bottom, bottom→top — so each
+four-directional 2D scan — left->right, right->left, top->bottom, bottom->top — so each
 position accumulates context along both axes at **O(HW)** cost rather than the O(H²W²)
 of dense self-attention.
 
@@ -142,7 +142,7 @@ at `/kaggle/input/`:
 | Cells | Stage |
 | --- | --- |
 | 0-2 | Environment setup and imports |
-| 3-7 | Paths, VisDrone → YOLO label conversion, dataset YAML |
+| 3-7 | Paths, VisDrone -> YOLO label conversion, dataset YAML |
 | 8-12 | Density heatmap, adaptive slicer, tiling visualisation |
 | 13-15 | `SelectiveScan1D`, `VMambaBlock`, neck injection |
 | 16-17 | Sliced inference with WBF, scale-balanced loss patch |
